@@ -1,5 +1,10 @@
 # Nöbet SOC L1 · Proje devri
 
+## 7.0 · SOC inceleme ekranları
+
+routes7 ve view7 dört ayrı sayfa oluşturur. records7, detail7 ve pivot7 ortak kanıtları ve ilişkili kayıtları gösterir. data.soc6.edition alanı olmayan kayıtlar eski bank6 sırasını korur. edition 7 bank6 ve bank7 kullanır. Mevcut şablonları yeniden sıralama. PWA önbelleği 7.0. python test.py --sync ve python offline.py çalıştır.
+
+
 ## 6.0 · SOC simülatörü
 
 room6 ekranı, bank6 şablonları, incidents6 üreticisi ve score6 değerlendirmesi ana HTML içindedir. data.soc6 isteğe bağlıdır. Geçmiş turlar metin olarak saklanır. Açık turun kanıt numaraları seed ve şablon sırasına bağlıdır. Bunları değiştirirken eski eşlemeyi koru. PWA önbelleği 6.0. python test.py --sync dört grubu çalıştırır. python offline.py ile 503 geri dönüşünü denetle.

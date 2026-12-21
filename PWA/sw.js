@@ -1,4 +1,4 @@
-const own='nobet-'+self.registration.scope+'-',version=own+'6.0'
+const own='nobet-'+self.registration.scope+'-',version=own+'7.0'
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png']
 self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(files)).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(names=>Promise.all(names.filter(n=>n.startsWith(own)&&n!==version).map(n=>caches.delete(n)))).then(()=>self.clients.claim())))

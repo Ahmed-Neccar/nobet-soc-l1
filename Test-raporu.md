@@ -1,5 +1,10 @@
 # Nöbet · İşlev kontrolü
 
+## 7.0 · SOC inceleme ekranları
+
+Geçici Chrome profillerinde dört test grubu ve çevrimdışı 503 kontrolü geçti. SOC testinde 18 tür, 6.0 uyumluluğu, dört ekran, iki tema, dar pencere, kaynak filtresi, ortak not ve kanıt, alan adı ve cihaz üzerinden geçişler sınandı. Fiziksel telefon ve gerçek kurum verileri kullanılmadı.
+
+
 ## 6.0 · SOC simülatörü
 
 Chrome geçici profillerinde SOC PASS, FIVE PASS 26 + 1, DESK PASS 936 + 3 ve DONE 803 + 3 reload geçti. tests/soc.js 100 üretim girdisi, iki tema, filtreler, kararlar, çift gönderim, arşiv, kayıt doğrulama, JSON aktarımı ve yarım kalan turu kontrol eder. OFFLINE PASS dört önbellek girdisi ve iki 503 geri dönüşünü doğruladı. Fiziksel telefon ve harici bağlantılar denenmedi.

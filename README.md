@@ -1,5 +1,10 @@
 # Nöbet · SOC Analyst L1
 
+## 7.0 · SOC inceleme ekranları
+
+SOC simülatöründen Log yönetimi, Cihaz inceleme, E-posta ve Tehdit istihbaratı ekranlarına geç. Kaydı açarak kanıt seç. Cihaz düğmeleri yalnızca filtre uygular. Aktif alarmı değiştirmek için Alarm masasına dön. İleti alanını sorgulayabilir ve aynı cihazın loglarına geçebilirsin. Tüm kayıtlar yapaydır. Yeni turlar 18 olay türünden dördünü kullanır. 6.0 sürümünden kalan açık tur bitince yeni havuz devreye girer.
+
+
 ## 6.0 · SOC simülatörü
 
 Sol menüden SOC simülatörünü aç. Her turda altı olay türünden dördü ve 24 yapay kayıt üretilir. Kullanıcı, cihaz veya IP düğmesiyle daralt. Günlük, cihaz, e-posta ve istihbarat sekmelerinden iki kanıt seç. Gerçek tehdidi L2 ekibine aktar, yanlış alarmı kapat. Gerekçeni yazıp kararı gönder. Karar 40, işlem 20, iki kanıt toplam 40 puandır. Dört karardan sonra arşivleyip yeni tur oluştur. Ücret ve günlük tur kotası yoktur. Senaryolar tekrarlanabilir. Yerel arşiv tarayıcı alanını kullanır. Notlar JSON ve metin raporuna dahil edilir. Gerçek kişisel veya kurumsal veri girme.
