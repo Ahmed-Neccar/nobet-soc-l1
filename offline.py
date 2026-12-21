@@ -17,7 +17,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
  await fetch('stop')
  for(let u of ['./','index.html']){
  let r=await fetch(u)
- if(!r.ok||!(await r.text()).includes('function finalPage5'))throw Error('fallback')
+ if(!r.ok||!(await r.text()).includes('function room6'))throw Error('fallback')
  }
  await fetch('pass')
 })().catch(()=>fetch('fail'))

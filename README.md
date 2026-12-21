@@ -1,5 +1,10 @@
 # Nöbet · SOC Analyst L1
 
+## 6.0 · SOC simülatörü
+
+Sol menüden SOC simülatörünü aç. Her turda altı olay türünden dördü ve 24 yapay kayıt üretilir. Kullanıcı, cihaz veya IP düğmesiyle daralt. Günlük, cihaz, e-posta ve istihbarat sekmelerinden iki kanıt seç. Gerçek tehdidi L2 ekibine aktar, yanlış alarmı kapat. Gerekçeni yazıp kararı gönder. Karar 40, işlem 20, iki kanıt toplam 40 puandır. Dört karardan sonra arşivleyip yeni tur oluştur. Ücret ve günlük tur kotası yoktur. Senaryolar tekrarlanabilir. Yerel arşiv tarayıcı alanını kullanır. Notlar JSON ve metin raporuna dahil edilir. Gerçek kişisel veya kurumsal veri girme.
+
+
 ## Nöbet 5 · Çalışma planım
 
 Genel bakıştan son derse dön veya Çalışma planım ekranını aç. Alt + Shift + G son derse, Alt + Shift + P plana gider. Öneri sırası önce zamanı gelen tekrar, sonra yanlış yapılan konu, ardından ilk eksik görevdir. Grafikler son günlük sınavları gösterir. Hafta başlığına dokunarak konuları karşılaştır ve kişisel notlarını içerebilen olay raporunu indir.

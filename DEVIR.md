@@ -1,5 +1,10 @@
 # Nöbet SOC L1 · Proje devri
 
+## 6.0 · SOC simülatörü
+
+room6 ekranı, bank6 şablonları, incidents6 üreticisi ve score6 değerlendirmesi ana HTML içindedir. data.soc6 isteğe bağlıdır. Geçmiş turlar metin olarak saklanır. Açık turun kanıt numaraları seed ve şablon sırasına bağlıdır. Bunları değiştirirken eski eşlemeyi koru. PWA önbelleği 6.0. python test.py --sync dört grubu çalıştırır. python offline.py ile 503 geri dönüşünü denetle.
+
+
 ## 5.0 · 21 Aralık 2026
 
 Ana kaynak SOC-L1.html içinde hub5, weak5, custom5, week5, safety5, finalPage5 ve valid5 eklendi. data.final5 isteğe bağlıdır. Eski anahtar ve mevcut bölümler korunur. Son ders ve dışa aktarma tarihi tarayıcıya özel .day ve .export anahtarlarındadır. Geri yüklemede bu tercihler taşınmaz. Bitirme vardiyası arşivi desk.history kullanır. Yeni mülakat en sona eklendi, eski indeksler değişmedi. Özgün eğitim içeriğini ve bağlantıları koru. Gizli depo Ahmed-Neccar/nobet-soc-l1.

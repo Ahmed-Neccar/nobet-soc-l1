@@ -1,5 +1,10 @@
 # Nöbet · İşlev kontrolü
 
+## 6.0 · SOC simülatörü
+
+Chrome geçici profillerinde SOC PASS, FIVE PASS 26 + 1, DESK PASS 936 + 3 ve DONE 803 + 3 reload geçti. tests/soc.js 100 üretim girdisi, iki tema, filtreler, kararlar, çift gönderim, arşiv, kayıt doğrulama, JSON aktarımı ve yarım kalan turu kontrol eder. OFFLINE PASS dört önbellek girdisi ve iki 503 geri dönüşünü doğruladı. Fiziksel telefon ve harici bağlantılar denenmedi.
+
+
 ## 5.0 · 21 Aralık 2026
 
 Chrome geçici profillerinde python test.py ile FIVE PASS 26 + 1, DESK PASS 936 + 3 ve DONE 803 + 3 reload geçti. Yeni kontroller iki temada dar pencere, kayıt sağlığı, derse dönüş, haftalık rapor, hedefli sınav, kısmi vardiya geri yükleme, uygulamalı mülakat, üç düzey, filtreleme, eksik giriş, puan, bozuk kanıt, önizleme iptali ve yeniden açılışı kapsar. PWA ve ana kaynak eşleşti.
