@@ -1,5 +1,9 @@
 # Nöbet · SOC Analyst L1
 
+**[Nöbet’i tarayıcıda aç](https://ahmed-neccar.github.io/nobet-soc-l1/)**
+
+İndirme veya üyelik gerekmez. İlerlemen ve notların kullandığın tarayıcıda saklanır. Yerel sürümden geçiyorsan önce oradan JSON yedeğini indir. Canlı sitede Yedekleme bölümünden içe aktar. Bu işlem canlı adresteki mevcut kayıtların yerini alır.
+
 ## 7.0 · SOC inceleme ekranları
 
 SOC simülatöründen Log yönetimi, Cihaz inceleme, E-posta ve Tehdit istihbaratı ekranlarına geç. Kaydı açarak kanıt seç. Cihaz düğmeleri yalnızca filtre uygular. Aktif alarmı değiştirmek için Alarm masasına dön. İleti alanını sorgulayabilir ve aynı cihazın loglarına geçebilirsin. Tüm kayıtlar yapaydır. Yeni turlar 18 olay türünden dördünü kullanır. 6.0 sürümünden kalan açık tur bitince yeni havuz devreye girer.

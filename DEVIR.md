@@ -1,5 +1,9 @@
 # Nöbet SOC L1 · Proje devri
 
+## GitHub Pages
+
+https://ahmed-neccar.github.io/nobet-soc-l1/ adresi gh-pages dalının kökünden sunulur. main otomatik yayımlanmaz. Testlerden sonra git fetch origin gh-pages çalıştır. PowerShell ile $tree = git rev-parse HEAD:PWA ve $release = git commit-tree $tree -p FETCH_HEAD -m "PWA güncellemesi" komutlarını sırayla çalıştır. Ardından git push origin "${release}:refs/heads/gh-pages" ile yayımla. Canlı dosyaları ve önbellek sürümünü doğrula.
+
 ## 7.0 · SOC inceleme ekranları
 
 routes7 ve view7 dört ayrı sayfa oluşturur. records7, detail7 ve pivot7 ortak kanıtları ve ilişkili kayıtları gösterir. data.soc6.edition alanı olmayan kayıtlar eski bank6 sırasını korur. edition 7 bank6 ve bank7 kullanır. Mevcut şablonları yeniden sıralama. PWA önbelleği 7.0. python test.py --sync ve python offline.py çalıştır.
