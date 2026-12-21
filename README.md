@@ -1,5 +1,16 @@
 # Nöbet · SOC Analyst L1
 
+## Nöbet 5 · Çalışma planım
+
+Genel bakıştan son derse dön veya Çalışma planım ekranını aç. Alt + Shift + G son derse, Alt + Shift + P plana gider. Öneri sırası önce zamanı gelen tekrar, sonra yanlış yapılan konu, ardından ilk eksik görevdir. Grafikler son günlük sınavları gösterir. Hafta başlığına dokunarak konuları karşılaştır ve kişisel notlarını içerebilen olay raporunu indir.
+
+Hedefli değerlendirme 25 dakika sürer. Son yanıtlarda yanlış veya boş kalan sorular, ilgili ders ve genel havuz sırasıyla kullanılır. Aynı gün çakışan sonuçlarda deneme kaydı önceliklidir. Devam eden sınav veya mülakat korunur. Uygulamalı mülakat 90 saniyedir. Portföy kontrolü boş alanları gösterir, metnin doğruluğunu değerlendirmez.
+
+Analist merkezinden Bitirme vardiyası açılır. Rehberli, analist veya uzman seç. Üç alarmı sekiz yapay kayıttan çöz. Kayıt ayrıntısında cihaz veya kullanıcı düğmesine basarak filtrele. Gerekçeni ortak nota yaz. 9 ve 5 dakikalık hedefler süre dolunca oturumu kapatmaz. Yeni vardiya açıldığında önceki sonuç vardiya geçmişine eklenir.
+
+Yedekleme ekranındaki büyüklük yaklaşık bir değerdir. Son indirme isteği tarayıcının dosyayı kaydettiğini garanti etmez. Haftalık hatırlatma uygulama içindedir. Önizlemede günlük ve haftalık not alanları sayılır. Yedek yüklemek mevcut kayıtları değiştirir. Yerel kısayol ve indirme tarihi cihazda kalır.
+
+
 ## Günlük analist ekranları
 
 Mevcut dosyanı aynı tarayıcı profilinde ve aynı konumda kullan. Açık sekmeden önce JSON yedeğini indir ve F5 ile yenile. Görevin başındaki **Günün analist ekranı** düğmesi dersin altındaki uygulamaya götürür. **Analist merkezi** menüsünden istediğin güne de geçebilirsin. Eski kaydın varsa ilk açılışta yerel bir kopya saklanmaya çalışılır. Yedekleme bölümündeki **Simülasyon öncesini indir** düğmesi bu kopyayı indirir. Kota sorunlarına ve tarayıcı temizliğine karşı kendi JSON yedeğini ayrıca sakla.

@@ -1,5 +1,12 @@
 # Nöbet SOC L1 · Proje devri
 
+## 5.0 · 21 Aralık 2026
+
+Ana kaynak SOC-L1.html içinde hub5, weak5, custom5, week5, safety5, finalPage5 ve valid5 eklendi. data.final5 isteğe bağlıdır. Eski anahtar ve mevcut bölümler korunur. Son ders ve dışa aktarma tarihi tarayıcıya özel .day ve .export anahtarlarındadır. Geri yüklemede bu tercihler taşınmaz. Bitirme vardiyası arşivi desk.history kullanır. Yeni mülakat en sona eklendi, eski indeksler değişmedi. Özgün eğitim içeriğini ve bağlantıları koru. Gizli depo Ahmed-Neccar/nobet-soc-l1.
+
+Güncel doğrulama için python test.py --sync ve python offline.py çalıştır. Yeni test tests/five.js. Önbellek 5.0. Eski test sayıları tarihsel bilgidir. Özel JSON, Chrome profilleri ve kullanıcı kayıtlarını depoya koyma.
+
+
 ## Yeni sohbete gönderilecek mesaj
 
 Bu ZIP içindeki mevcut Türkçe Nöbet SOC L1 projesini kaldığı yerden sürdür. Önce DEVIR.md, README.md ve Test-raporu.md dosyalarını, ardından SOC-L1.html kaynak kodunu incele. Mevcut uygulamayı temel al. 60 günlük müfredatı, görevleri, ilerlemeyi, notları, videoları, kaynakları ve diğer işlevleri koru. Kişisel JSON yedeğimi istemeden yapay kayıtlarla çalış. Yeni isteğimi aşağıda belirteceğim. Değişiklik yaparsan tek dosyalı sürümü ve PWA sürümünü birlikte güncelle. İlgili testleri çalıştır, hataları düzelt ve gerçekten test ettiğin kapsamı bildir. Güncel uygulamayı, kaynakları, testleri ve devir belgesini bir ZIP olarak teslim et. Yeni bir istek belirtmediysem önce projeyi kısaca tanıt ve bekle.
@@ -22,7 +29,7 @@ Anahtarı, eski kayıt uyumluluğunu ve sekme çakışması denetimini koru. val
 
 ## Geliştirme ve test
 
-Python 3.10 veya üstü ve Chrome ya da Chromium ile paket kökünde python test.py çalıştır. Gerekirse CHROME ortam değişkenine tarayıcının tam yolunu ata. Betik geçici profillerle çalışır. tests altındaki JS parçalarını canlı sayfaya yapıştırma. Beklenen mevcut sonuçlar DESK PASS 936 + 3 ve DONE 802 + 3 reload. Bunlar iki otomatik test grubudur. Test-raporu.md önceki sürümlerdeki ek kontrolleri de belgeler.
+Python 3.10 veya üstü ve Chrome ya da Chromium ile paket kökünde python test.py çalıştır. Gerekirse CHROME ortam değişkenine tarayıcının tam yolunu ata. Betik geçici profillerle çalışır. tests altındaki JS parçalarını canlı sayfaya yapıştırma. Beklenen mevcut sonuçlar DESK PASS 936 + 3 ve DONE 803 + 3 reload. Bunlar önceki iki otomatik test grubudur. Test-raporu.md önceki sürümlerdeki ek kontrolleri de belgeler.
 
 Ana HTML değiştikten sonra python test.py --sync komutu PWA/index.html dosyasını ana HTML ve manifest etiketlerinden yeniden üretir ve iki testi çalıştırır. PWA'ya özel değişiklikler varsa önce eşitleme kodunu gözden geçir. Yeni PWA sürümünde PWA/sw.js önbellek sürümünü güncelle. Ayrıca dar ekranda iki temayı, JSON aktarımını, yeni özelliği ve çevrimdışı davranışı doğrula. Test çalıştıramadığın ortamda bunu açıkça belirt.
 

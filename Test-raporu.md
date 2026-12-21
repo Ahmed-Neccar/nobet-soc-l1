@@ -1,5 +1,12 @@
 # Nöbet · İşlev kontrolü
 
+## 5.0 · 21 Aralık 2026
+
+Chrome geçici profillerinde python test.py ile FIVE PASS 26 + 1, DESK PASS 936 + 3 ve DONE 803 + 3 reload geçti. Yeni kontroller iki temada dar pencere, kayıt sağlığı, derse dönüş, haftalık rapor, hedefli sınav, kısmi vardiya geri yükleme, uygulamalı mülakat, üç düzey, filtreleme, eksik giriş, puan, bozuk kanıt, önizleme iptali ve yeniden açılışı kapsar. PWA ve ana kaynak eşleşti.
+
+python offline.py dört önbellek girdisini ve 503 sırasında kök ile index.html için güncel kodun dönüşünü doğruladı. Fiziksel telefon, harici bağlantılar, gerçek kişisel kayıtlar ve fiziksel yazdırma denenmedi. Aşağıdaki sonuçlar önceki sürümlere aittir.
+
+
 ## Günlük analist ekranları ve vardiya
 
 Son sürüm ayrı Chrome profillerinde, örnek kayıtlar ve yapay veriler kullanılarak test edildi. Gerçek çalışma kayıtlarına erişilmedi.
