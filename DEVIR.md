@@ -12,7 +12,7 @@ room6 ekranı, bank6 şablonları, incidents6 üreticisi ve score6 değerlendirm
 
 ## 5.0 · 21 Aralık 2026
 
-Ana kaynak SOC-L1.html içinde hub5, weak5, custom5, week5, safety5, finalPage5 ve valid5 eklendi. data.final5 isteğe bağlıdır. Eski anahtar ve mevcut bölümler korunur. Son ders ve dışa aktarma tarihi tarayıcıya özel .day ve .export anahtarlarındadır. Geri yüklemede bu tercihler taşınmaz. Bitirme vardiyası arşivi desk.history kullanır. Yeni mülakat en sona eklendi, eski indeksler değişmedi. Özgün eğitim içeriğini ve bağlantıları koru. Gizli depo Ahmed-Neccar/nobet-soc-l1.
+Ana kaynak SOC-L1.html içinde hub5, weak5, custom5, week5, safety5, finalPage5 ve valid5 eklendi. data.final5 isteğe bağlıdır. Eski anahtar ve mevcut bölümler korunur. Son ders ve dışa aktarma tarihi tarayıcıya özel .day ve .export anahtarlarındadır. Geri yüklemede bu tercihler taşınmaz. Bitirme vardiyası arşivi desk.history kullanır. Yeni mülakat en sona eklendi, eski indeksler değişmedi. Özgün eğitim içeriğini ve bağlantıları koru. Herkese açık depo Ahmed-Neccar/nobet-soc-l1.
 
 Güncel doğrulama için python test.py --sync ve python offline.py çalıştır. Yeni test tests/five.js. Önbellek 5.0. Eski test sayıları tarihsel bilgidir. Özel JSON, Chrome profilleri ve kullanıcı kayıtlarını depoya koyma.
 
